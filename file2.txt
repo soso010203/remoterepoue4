@@ -1,0 +1,2 @@
+1 File im remoterepo in dev branch
+2. Version vom file im geklonten repo
